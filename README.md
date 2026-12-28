@@ -1,3 +1,11 @@
+# SAMPSON — Rust port (Fase 8)
+
+> **Rust rewrite** untuk [samp-server-rust](https://github.com/NathanKanaeru/samp-rust) (Fase 8 plugin ABI), clean-room dari `.inc`/README publik asli saja (source asli tidak dibaca/disalin). Kode Rust di [`rust/`](rust/): 16 native JSON path-delimiter, packed BELUM ABI, 2 test. Ledger native/forward + bagian BELUM TERBUKTI: `rust/crates/plugin-sampson/QA-LEDGER.md`.
+>
+> Credits: plugin asli oleh penulis [Hual/SAMPSON](https://github.com/Hual/SAMPSON). Licence: licence repo asli (lihat LICENSE di repo ini) berlaku juga untuk rewrite Rust ini. Bagian dari [awesome-samp-rust-plugins](https://github.com/EvilNathan/awesome-samp-rust-plugins), topic `samp-rust-plugin`. README asli di bawah.
+
+---
+
 SAMPSON
 =======
 
